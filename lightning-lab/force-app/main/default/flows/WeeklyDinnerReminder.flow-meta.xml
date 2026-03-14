@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Flow xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Weekly email reminder to shop for dinner</description>
+    <interviewLabel>Weekly Dinner Reminder</interviewLabel>
+    <processType>Scheduled</processType>
+    <startElementReference>Send_Email</startElementReference>
+    <schedule>
+        <frequency>Weekly</frequency>
+        <startDateTime>2026-03-18T18:00:00.000Z</startDateTime>
+        <daysOfWeek>Wednesday</daysOfWeek>
+    </schedule>
+    <elements>
+        <FlowAction>
+            <name>Send_Email</name>
+            <actionType>SendEmail</actionType>
+            <label>Send Email Reminder</label>
+            <inputAssignments>
+                <name>emailAddresses</name>
+                <value>reb.and.mic@gmail.com</value>
+            </inputAssignments>
+            <inputAssignments>
+                <name>subject</name>
+                <value>Remember to shop for dinner!</value>
+            </inputAssignments>
+            <inputAssignments>
+                <name>body</name>
+                <value>This is your weekly reminder to shop for dinner every Wednesday.</value>
+            </inputAssignments>
+        </FlowAction>
+    </elements>
+</Flow>
